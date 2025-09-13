@@ -58,3 +58,5 @@ htmlcov/
 *memory.py
 *models.py
 *tool.py
+*tutorials/agent/reflect.py
+*tutorials/langchain-agent/

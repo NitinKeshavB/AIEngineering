@@ -1,5 +1,7 @@
 ## Getting Started
 
+Follow this procedure to get your project set up.
+
 ```shell
 # Install uv package manager
 pip install uv

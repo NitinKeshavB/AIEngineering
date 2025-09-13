@@ -14,7 +14,7 @@
         .venv\Scripts\Activate
         For details, see: https://code.visualstudio.com/docs/python/environments#_select-and-activate-an-environment
 
-In the Terminal, please follow this procedure:
+Open your OS shell terminal and run through these shell commands:
 
 #### Step 1 - Clone the repo
 ```shell

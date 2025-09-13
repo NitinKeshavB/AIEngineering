@@ -1,5 +1,8 @@
 ## Getting Started
 
+- Pre-requisite
+    - This tutorial assumes that you have Python and pip already installed in your computer.
+
 - Where to run these commands
     - Open the project folder in VS Code.
     - Open the integrated terminal: View > Terminal (or Ctrl+`).
@@ -23,10 +26,14 @@ git clone https://github.com/Join-AI-School/AIE-Cohort-202509.git
 
 uv is a fast, Rust-based Python packaging tool that handles virtual environments, dependency resolution, and reproducible installs with a single, consistent CLI. It replaces the usual pip + venv + pip-tools workflow and speeds up installs significantly. Alternatives like pip/venv, pip-tools, Poetry, Hatch, or PDM are valid, but we’ll standardize on uv in this class to keep setup simple and consistent.
 
+Install uv with pip.
+
 ```shell
-# Run this in the terminal
+# Run this in the terminal (assumes pip is installed)
 pip install uv
 ```
+
+If pip is not installed, install Python (which includes pip) from https://www.python.org/downloads/ and retry.
 
 #### Step 3 - Go to the project directory
 

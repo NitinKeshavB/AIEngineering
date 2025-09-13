@@ -3,7 +3,6 @@ import os
 from dotenv import load_dotenv
 # Load AI providers
 from groq import Groq
-from openai import OpenAI
 
 load_dotenv()
 

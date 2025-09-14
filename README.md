@@ -77,6 +77,12 @@ uv sync                    # This installs the libraries listed in pyproject.tom
 source .venv/bin/activate  # This activates the Python environment environment
 ```
 
+!Note:
+You must run this command every time you start a new terminal session for your project. Activating the environment ensures that Python and pip use the packages installed in your project, not the global system packages.
+```
+source .venv/bin/activate
+```
+
 #### Step 5 - Create a .env file
 
 We will be using AI model providers such as Groq, OpenAI, Google. These provides
@@ -102,4 +108,29 @@ GROQ_API_KEY="sk_................................."
 python tutorials/agent/start.py
 # If you get an output like this, then you are good to go:
 # Hello! 👋 How can I assist you with your financial questions or goals today?
+```
+
+## Updating Your Project Directory
+To update your repository with the latest changes from GitHub, open your terminal in the project directory and run:
+
+```shell
+git pull
+```
+
+This command fetches and merges any new commits from the remote repository into your local copy.
+
+After updating the code, you may need to update your Python environment to ensure all dependencies are up to date. Run:
+
+```shell
+uv sync
+```
+
+This will install or update any packages listed in `pyproject.toml` that have changed since your last sync.
+
+If you add new dependencies to `pyproject.toml`, always run `uv sync` to keep your environment consistent.
+
+Finally, activate your environment and you are ready to go!
+
+```shell
+source .venv/bin/activate
 ```

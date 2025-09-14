@@ -55,7 +55,5 @@ htmlcov/
 !.env.example
 
 # Project files
-*tmp_memory.py
-*tool.py
-*tutorials/agent/reflect.py
-*tutorials/langchain-agent/
+*reflect.py
+teaching/*

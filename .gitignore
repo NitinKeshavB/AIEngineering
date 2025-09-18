@@ -53,6 +53,7 @@ htmlcov/
 .env
 .env.*
 !.env.example
+gcp-service-account-key.json
 
 # Project files
 *reflect.py

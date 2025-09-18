@@ -1,0 +1,4 @@
+user_id,name,email,created_at,state,country,asset,credit_score,credit_balance,checking_balance
+U001,Alice Smith,alice@example.com,2024-09-01T10:00:00,CA,USA,43629.69,716,9487.44,4748.37
+U002,Bob Jones,bob@example.com,2024-09-02T11:00:00,NY,USA,26957.72,684,9949.19,3721.4
+U003,Charlie Lee,charlie@example.com,2024-09-03T12:00:00,TX,USA,19298.9,724,3152.72,1894.64

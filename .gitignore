@@ -53,7 +53,14 @@ htmlcov/
 .env
 .env.*
 !.env.example
+
+# GCP credentials and service account keys
 gcp-service-account-key.json
+gcp-cicd-sa-key.json
+*-service-account-key.json
+*.json.key
+service-account.json
+credentials.json
 
 # Project files
 *reflect.py

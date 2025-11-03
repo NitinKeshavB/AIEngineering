@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: financial-agent-api
+  namespace: prod
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: financial-agent-api
+  template:
+    metadata:
+      labels:
+        app: financial-agent-api
+    spec:
+      containers:
+      - name: financial-agent-api
+        image: us-central1-docker.pkg.dev/g-ai-agentic-prod/financial-agent-repo-nk/financial-agent-image:latest
+        ports:
+        - containerPort: 8000
+        envFrom:
+        - secretRef:
+            name: app-secrets

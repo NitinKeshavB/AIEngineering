@@ -41,8 +41,8 @@ prompt = create_system_prompt(name="Kevin")
 def invoke_model(client, model, system_prompt, message_history=[]):
 
     response = client.chat.completions.create(
-        model = model,
-        messages = [system_prompt] + message_history,
+        model=model,
+        messages=[system_prompt] + message_history,
         stream=False,
         temperature=0
     )

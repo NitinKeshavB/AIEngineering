@@ -151,7 +151,7 @@ def tool_selection(select_tool, arg=None):
         return func()    
     return func(arg)
 
-print(prompt_with_tool['content'])
+#print("i am here",prompt_with_tool['content'])
 
 
 # %%
@@ -168,6 +168,7 @@ def run_agent():
 
         # Prompt user input
         user_message = input("Your input: ")
+        
 
         # Update message
         memory.append(create_user_message(user_message))
@@ -181,16 +182,26 @@ def run_agent():
             message_history=memory,
         )
 
+        #print(f"prompt_with_tool - nitin : {prompt_with_tool}")
         # Handle potential tool calls
+
+        print(f'Assistant: {ai_message}')
         try:
             # Create message                
-            tool_request = json.loads(ai_message)        
+            tool_request = json.loads(ai_message)
+            print(f"tool_request -nitin : {tool_request}")
+                  
             memory.append(create_tool_message(tool_request, method='request'))
+
+            print(f"Invoking request is: {memory}")
             # Output tool
             tool_output = tool_selection(tool_request['tool'], tool_request['arg'])            
-            memory.append(create_tool_message(tool_output, method='response'))            
+            memory.append(create_tool_message(tool_output, method='response')) 
+            print(f"Invoking response is: {memory}")           
         except:
-            continue        
+            continue       
+
+        print("prompt_with_tool 2", prompt_with_tool)
 
         # Invoke model given tool response
         ai_message = invoke_model(

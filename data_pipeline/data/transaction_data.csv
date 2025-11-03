@@ -1,491 +1,341 @@
 transaction_id,user_id,amount,currency,transaction_date,description,category
-T001,U001,21.47,USD,2025-07-20T11:26:22,Movie tickets,Travel
-T002,U001,451.22,USD,2025-06-13T11:26:22,Flight booking,Entertainment
-T003,U001,51.99,USD,2025-07-21T11:26:22,Grocery store purchase,Travel
-T004,U001,357.97,USD,2025-07-11T11:26:22,Electric bill,Utilities
-T005,U001,74.82,USD,2025-09-03T11:26:22,Movie tickets,Entertainment
-T006,U001,363.83,USD,2025-06-10T11:26:22,Restaurant dinner,Groceries
-T007,U001,140.42,USD,2025-06-23T11:26:22,Restaurant dinner,Dining
-T008,U001,77.18,USD,2025-09-06T11:26:22,Movie tickets,Groceries
-T009,U001,129.96,USD,2025-07-28T11:26:22,Grocery store purchase,Utilities
-T010,U001,222.64,USD,2025-08-20T11:26:22,Electric bill,Utilities
-T011,U001,168.36,USD,2025-07-04T11:26:22,Restaurant dinner,Groceries
-T012,U001,403.9,USD,2025-06-28T11:26:22,Flight booking,Groceries
-T013,U001,339.29,USD,2025-07-04T11:26:22,Flight booking,Groceries
-T014,U001,153.37,USD,2025-07-27T11:26:22,Restaurant dinner,Groceries
-T015,U001,421.27,USD,2025-08-13T11:26:22,Movie tickets,Groceries
-T016,U001,373.0,USD,2025-06-15T11:26:22,Flight booking,Utilities
-T017,U001,121.77,USD,2025-08-23T11:26:22,Restaurant dinner,Dining
-T018,U001,34.28,USD,2025-07-23T11:26:22,Restaurant dinner,Dining
-T019,U001,385.99,USD,2025-07-06T11:26:22,Electric bill,Entertainment
-T020,U001,82.99,USD,2025-07-23T11:26:22,Movie tickets,Travel
-T021,U001,466.37,USD,2025-06-23T11:26:22,Grocery store purchase,Groceries
-T022,U001,104.91,USD,2025-07-24T11:26:22,Grocery store purchase,Entertainment
-T023,U001,218.41,USD,2025-07-11T11:26:22,Electric bill,Dining
-T024,U001,27.86,USD,2025-08-24T11:26:22,Restaurant dinner,Entertainment
-T025,U001,411.51,USD,2025-08-27T11:26:22,Restaurant dinner,Utilities
-T026,U001,159.35,USD,2025-09-09T11:26:22,Electric bill,Groceries
-T027,U001,402.58,USD,2025-07-19T11:26:22,Movie tickets,Utilities
-T028,U001,448.15,USD,2025-06-22T11:26:22,Restaurant dinner,Utilities
-T029,U001,20.05,USD,2025-06-24T11:26:22,Movie tickets,Dining
-T030,U001,306.9,USD,2025-08-26T11:26:22,Electric bill,Utilities
-T031,U001,41.46,USD,2025-08-07T11:26:22,Movie tickets,Utilities
-T032,U001,87.48,USD,2025-07-03T11:26:22,Electric bill,Groceries
-T033,U001,380.28,USD,2025-07-04T11:26:22,Grocery store purchase,Entertainment
-T034,U001,199.65,USD,2025-08-05T11:26:22,Restaurant dinner,Travel
-T035,U001,90.65,USD,2025-06-22T11:26:22,Movie tickets,Utilities
-T036,U001,22.92,USD,2025-07-19T11:26:22,Electric bill,Entertainment
-T037,U001,289.81,USD,2025-09-02T11:26:22,Electric bill,Entertainment
-T038,U001,205.03,USD,2025-08-07T11:26:22,Grocery store purchase,Entertainment
-T039,U001,83.29,USD,2025-09-11T11:26:22,Restaurant dinner,Entertainment
-T040,U001,382.23,USD,2025-07-31T11:26:22,Movie tickets,Groceries
-T041,U001,439.85,USD,2025-06-21T11:26:22,Electric bill,Travel
-T042,U001,115.79,USD,2025-06-13T11:26:22,Restaurant dinner,Groceries
-T043,U001,438.81,USD,2025-07-05T11:26:22,Electric bill,Travel
-T044,U001,438.4,USD,2025-07-06T11:26:22,Restaurant dinner,Dining
-T045,U001,470.11,USD,2025-07-21T11:26:22,Movie tickets,Dining
-T046,U001,243.73,USD,2025-07-15T11:26:22,Restaurant dinner,Utilities
-T047,U001,391.61,USD,2025-08-18T11:26:22,Grocery store purchase,Dining
-T048,U001,207.47,USD,2025-08-06T11:26:22,Electric bill,Dining
-T049,U001,431.51,USD,2025-08-18T11:26:22,Electric bill,Entertainment
-T050,U001,191.96,USD,2025-08-01T11:26:22,Restaurant dinner,Utilities
-T051,U001,473.82,USD,2025-07-15T11:26:22,Flight booking,Dining
-T052,U001,271.08,USD,2025-08-11T11:26:22,Flight booking,Entertainment
-T053,U001,17.53,USD,2025-08-31T11:26:22,Grocery store purchase,Dining
-T054,U001,432.13,USD,2025-09-07T11:26:22,Restaurant dinner,Travel
-T055,U001,43.63,USD,2025-06-28T11:26:22,Restaurant dinner,Groceries
-T056,U001,411.51,USD,2025-07-16T11:26:22,Grocery store purchase,Entertainment
-T057,U001,229.51,USD,2025-08-04T11:26:22,Grocery store purchase,Dining
-T058,U001,476.68,USD,2025-07-29T11:26:22,Movie tickets,Groceries
-T059,U001,337.76,USD,2025-08-20T11:26:22,Restaurant dinner,Dining
-T060,U001,319.59,USD,2025-07-05T11:26:22,Grocery store purchase,Groceries
-T061,U001,65.83,USD,2025-07-04T11:26:22,Movie tickets,Dining
-T062,U001,464.59,USD,2025-06-13T11:26:22,Flight booking,Utilities
-T063,U001,186.23,USD,2025-07-25T11:26:22,Electric bill,Groceries
-T064,U001,15.78,USD,2025-07-14T11:26:22,Movie tickets,Groceries
-T065,U001,225.94,USD,2025-08-27T11:26:22,Electric bill,Entertainment
-T066,U001,103.44,USD,2025-06-18T11:26:22,Restaurant dinner,Groceries
-T067,U001,466.12,USD,2025-09-18T11:26:22,Restaurant dinner,Groceries
-T068,U001,343.38,USD,2025-09-08T11:26:22,Restaurant dinner,Travel
-T069,U001,343.12,USD,2025-06-30T11:26:22,Flight booking,Utilities
-T070,U001,140.57,USD,2025-09-16T11:26:22,Flight booking,Utilities
-T071,U001,447.23,USD,2025-07-17T11:26:22,Movie tickets,Entertainment
-T072,U001,193.21,USD,2025-08-09T11:26:22,Grocery store purchase,Entertainment
-T073,U001,219.86,USD,2025-06-12T11:26:22,Grocery store purchase,Travel
-T074,U001,373.85,USD,2025-08-25T11:26:22,Flight booking,Entertainment
-T075,U001,38.15,USD,2025-07-24T11:26:22,Flight booking,Dining
-T076,U001,82.77,USD,2025-08-17T11:26:22,Movie tickets,Travel
-T077,U001,152.57,USD,2025-06-29T11:26:22,Flight booking,Groceries
-T078,U001,402.8,USD,2025-07-25T11:26:22,Electric bill,Utilities
-T079,U001,177.62,USD,2025-09-17T11:26:22,Flight booking,Utilities
-T080,U001,39.55,USD,2025-08-25T11:26:22,Grocery store purchase,Groceries
-T081,U001,226.89,USD,2025-08-24T11:26:22,Electric bill,Utilities
-T082,U001,309.64,USD,2025-08-13T11:26:22,Restaurant dinner,Dining
-T083,U001,79.2,USD,2025-06-27T11:26:22,Restaurant dinner,Utilities
-T084,U001,106.57,USD,2025-07-06T11:26:22,Electric bill,Groceries
-T085,U001,447.44,USD,2025-07-18T11:26:22,Flight booking,Utilities
-T086,U001,153.93,USD,2025-07-15T11:26:22,Grocery store purchase,Travel
-T087,U001,191.93,USD,2025-08-09T11:26:22,Movie tickets,Dining
-T088,U001,132.23,USD,2025-08-30T11:26:22,Flight booking,Entertainment
-T089,U001,488.44,USD,2025-09-18T11:26:22,Grocery store purchase,Dining
-T090,U001,449.18,USD,2025-08-07T11:26:22,Restaurant dinner,Entertainment
-T091,U001,58.05,USD,2025-09-10T11:26:22,Restaurant dinner,Utilities
-T092,U001,300.78,USD,2025-08-06T11:26:22,Electric bill,Groceries
-T093,U001,66.18,USD,2025-06-18T11:26:22,Grocery store purchase,Entertainment
-T094,U001,225.32,USD,2025-08-30T11:26:22,Grocery store purchase,Groceries
-T095,U001,424.2,USD,2025-08-18T11:26:22,Restaurant dinner,Groceries
-T096,U001,432.16,USD,2025-07-03T11:26:22,Flight booking,Utilities
-T097,U001,249.14,USD,2025-06-11T11:26:22,Restaurant dinner,Utilities
-T098,U001,240.68,USD,2025-08-07T11:26:22,Restaurant dinner,Entertainment
-T099,U001,283.88,USD,2025-09-10T11:26:22,Restaurant dinner,Groceries
-T100,U001,458.47,USD,2025-09-17T11:26:22,Grocery store purchase,Dining
-T101,U001,39.6,USD,2025-06-25T11:26:22,Electric bill,Dining
-T102,U001,56.39,USD,2025-07-26T11:26:22,Grocery store purchase,Dining
-T103,U001,117.11,USD,2025-07-14T11:26:22,Movie tickets,Utilities
-T104,U001,204.18,USD,2025-09-03T11:26:22,Electric bill,Utilities
-T105,U001,65.31,USD,2025-07-06T11:26:22,Electric bill,Dining
-T106,U001,208.56,USD,2025-08-19T11:26:22,Flight booking,Entertainment
-T107,U001,90.3,USD,2025-08-02T11:26:22,Movie tickets,Utilities
-T108,U001,92.47,USD,2025-09-02T11:26:22,Movie tickets,Travel
-T109,U001,427.55,USD,2025-07-02T11:26:22,Restaurant dinner,Dining
-T110,U001,238.8,USD,2025-07-25T11:26:22,Grocery store purchase,Utilities
-T111,U001,145.12,USD,2025-09-11T11:26:22,Movie tickets,Utilities
-T112,U001,23.91,USD,2025-07-10T11:26:22,Restaurant dinner,Utilities
-T113,U001,57.39,USD,2025-06-12T11:26:22,Electric bill,Travel
-T114,U001,95.83,USD,2025-08-20T11:26:22,Movie tickets,Groceries
-T115,U001,124.02,USD,2025-09-02T11:26:22,Grocery store purchase,Travel
-T116,U001,13.97,USD,2025-08-07T11:26:22,Electric bill,Groceries
-T117,U001,128.01,USD,2025-08-18T11:26:22,Movie tickets,Dining
-T118,U001,215.8,USD,2025-06-24T11:26:22,Flight booking,Utilities
-T119,U001,435.79,USD,2025-06-23T11:26:22,Movie tickets,Utilities
-T120,U001,208.85,USD,2025-07-07T11:26:22,Electric bill,Utilities
-T121,U001,453.1,USD,2025-08-04T11:26:22,Electric bill,Utilities
-T122,U001,483.44,USD,2025-07-20T11:26:22,Electric bill,Dining
-T123,U001,339.82,USD,2025-09-16T11:26:22,Flight booking,Utilities
-T124,U001,243.1,USD,2025-08-09T11:26:22,Electric bill,Entertainment
-T125,U001,357.26,USD,2025-07-12T11:26:22,Movie tickets,Entertainment
-T126,U001,296.18,USD,2025-06-23T11:26:22,Movie tickets,Travel
-T127,U001,372.55,USD,2025-07-29T11:26:22,Restaurant dinner,Travel
-T128,U001,354.88,USD,2025-09-14T11:26:22,Flight booking,Travel
-T129,U001,160.99,USD,2025-06-14T11:26:22,Electric bill,Groceries
-T130,U001,320.43,USD,2025-07-14T11:26:22,Movie tickets,Travel
-T131,U001,438.91,USD,2025-08-31T11:26:22,Flight booking,Dining
-T132,U001,312.08,USD,2025-06-19T11:26:22,Electric bill,Dining
-T133,U001,65.28,USD,2025-07-29T11:26:22,Movie tickets,Groceries
-T134,U001,151.95,USD,2025-08-19T11:26:22,Grocery store purchase,Entertainment
-T135,U001,101.13,USD,2025-06-14T11:26:22,Grocery store purchase,Groceries
-T136,U001,29.85,USD,2025-07-19T11:26:22,Movie tickets,Travel
-T137,U001,26.91,USD,2025-08-23T11:26:22,Grocery store purchase,Groceries
-T138,U001,217.89,USD,2025-08-07T11:26:22,Movie tickets,Groceries
-T139,U001,21.31,USD,2025-08-10T11:26:22,Electric bill,Groceries
-T140,U001,435.76,USD,2025-08-18T11:26:22,Movie tickets,Entertainment
-T141,U001,144.29,USD,2025-07-01T11:26:22,Restaurant dinner,Utilities
-T142,U001,334.34,USD,2025-09-17T11:26:22,Flight booking,Dining
-T143,U001,414.58,USD,2025-07-30T11:26:22,Restaurant dinner,Utilities
-T144,U001,464.28,USD,2025-08-25T11:26:22,Restaurant dinner,Entertainment
-T145,U001,470.58,USD,2025-06-25T11:26:22,Electric bill,Dining
-T146,U001,69.85,USD,2025-06-20T11:26:22,Movie tickets,Dining
-T147,U001,382.0,USD,2025-07-14T11:26:22,Movie tickets,Entertainment
-T148,U001,326.18,USD,2025-07-08T11:26:22,Movie tickets,Utilities
-T149,U001,191.15,USD,2025-09-11T11:26:22,Movie tickets,Groceries
-T150,U001,320.71,USD,2025-07-03T11:26:22,Electric bill,Dining
-T151,U001,223.05,USD,2025-06-23T11:26:22,Flight booking,Utilities
-T152,U001,486.16,USD,2025-08-10T11:26:22,Movie tickets,Dining
-T153,U001,10.63,USD,2025-09-17T11:26:22,Flight booking,Travel
-T154,U001,62.01,USD,2025-07-20T11:26:22,Electric bill,Entertainment
-T155,U001,445.39,USD,2025-08-29T11:26:22,Grocery store purchase,Entertainment
-T156,U001,319.57,USD,2025-09-04T11:26:22,Restaurant dinner,Groceries
-T157,U001,362.42,USD,2025-08-01T11:26:22,Flight booking,Travel
-T158,U001,248.95,USD,2025-09-03T11:26:22,Electric bill,Dining
-T159,U001,167.2,USD,2025-06-30T11:26:22,Grocery store purchase,Dining
-T160,U001,115.82,USD,2025-07-22T11:26:22,Movie tickets,Groceries
-T161,U001,245.42,USD,2025-09-04T11:26:22,Electric bill,Groceries
-T162,U001,299.96,USD,2025-06-29T11:26:22,Movie tickets,Utilities
-T163,U001,359.23,USD,2025-09-07T11:26:22,Movie tickets,Utilities
-T164,U001,273.92,USD,2025-07-09T11:26:22,Flight booking,Travel
-T165,U001,392.5,USD,2025-09-16T11:26:22,Flight booking,Entertainment
-T166,U001,186.47,USD,2025-07-11T11:26:22,Restaurant dinner,Groceries
-T167,U001,145.41,USD,2025-06-15T11:26:22,Electric bill,Entertainment
-T168,U001,55.8,USD,2025-07-07T11:26:22,Electric bill,Entertainment
-T169,U001,84.82,USD,2025-07-19T11:26:22,Grocery store purchase,Travel
-T170,U001,180.55,USD,2025-08-23T11:26:22,Electric bill,Entertainment
-T171,U001,429.36,USD,2025-06-29T11:26:22,Electric bill,Dining
-T172,U001,413.94,USD,2025-06-13T11:26:22,Grocery store purchase,Travel
-T173,U001,24.78,USD,2025-06-14T11:26:22,Grocery store purchase,Entertainment
-T174,U001,99.22,USD,2025-08-12T11:26:22,Electric bill,Entertainment
-T175,U001,341.29,USD,2025-06-26T11:26:22,Restaurant dinner,Dining
-T176,U001,371.41,USD,2025-09-11T11:26:22,Electric bill,Travel
-T177,U001,399.27,USD,2025-08-07T11:26:22,Restaurant dinner,Travel
-T178,U001,119.14,USD,2025-08-06T11:26:22,Flight booking,Entertainment
-T179,U001,188.08,USD,2025-07-05T11:26:22,Restaurant dinner,Travel
-T180,U001,455.13,USD,2025-07-22T11:26:22,Grocery store purchase,Groceries
-T181,U001,193.87,USD,2025-08-02T11:26:22,Grocery store purchase,Utilities
-T182,U001,233.91,USD,2025-08-18T11:26:22,Movie tickets,Dining
-T183,U001,218.83,USD,2025-07-21T11:26:22,Restaurant dinner,Entertainment
-T184,U001,184.04,USD,2025-07-05T11:26:22,Grocery store purchase,Utilities
-T185,U001,30.01,USD,2025-07-11T11:26:22,Restaurant dinner,Travel
-T186,U001,111.68,USD,2025-06-20T11:26:22,Flight booking,Travel
-T187,U001,480.79,USD,2025-08-23T11:26:22,Electric bill,Groceries
-T188,U001,240.75,USD,2025-08-01T11:26:22,Movie tickets,Groceries
-T189,U001,494.23,USD,2025-06-22T11:26:22,Restaurant dinner,Dining
-T190,U001,438.08,USD,2025-06-21T11:26:22,Movie tickets,Groceries
-T191,U001,473.83,USD,2025-07-03T11:26:22,Movie tickets,Dining
-T192,U001,297.2,USD,2025-09-14T11:26:22,Restaurant dinner,Groceries
-T193,U001,483.82,USD,2025-07-29T11:26:22,Movie tickets,Entertainment
-T194,U001,359.17,USD,2025-06-14T11:26:22,Electric bill,Utilities
-T195,U001,55.64,USD,2025-06-15T11:26:22,Flight booking,Utilities
-T196,U001,84.06,USD,2025-06-18T11:26:22,Grocery store purchase,Utilities
-T197,U001,166.47,USD,2025-07-19T11:26:22,Movie tickets,Utilities
-T198,U001,399.1,USD,2025-08-26T11:26:22,Restaurant dinner,Groceries
-T199,U001,473.07,USD,2025-07-29T11:26:22,Grocery store purchase,Dining
-T200,U001,99.15,USD,2025-07-03T11:26:22,Restaurant dinner,Dining
-T201,U001,13.63,USD,2025-06-10T11:26:22,Movie tickets,Entertainment
-T202,U001,186.74,USD,2025-07-02T11:26:22,Restaurant dinner,Travel
-T203,U001,356.55,USD,2025-07-17T11:26:22,Movie tickets,Dining
-T204,U001,14.47,USD,2025-09-14T11:26:22,Electric bill,Entertainment
-T205,U001,252.57,USD,2025-07-29T11:26:22,Movie tickets,Utilities
-T206,U001,374.36,USD,2025-06-19T11:26:22,Flight booking,Entertainment
-T207,U001,366.69,USD,2025-08-28T11:26:22,Movie tickets,Groceries
-T208,U001,126.81,USD,2025-07-12T11:26:22,Grocery store purchase,Groceries
-T209,U001,82.03,USD,2025-07-26T11:26:22,Grocery store purchase,Dining
-T210,U001,429.1,USD,2025-09-15T11:26:22,Grocery store purchase,Utilities
-T211,U001,236.42,USD,2025-08-25T11:26:22,Electric bill,Travel
-T212,U001,375.63,USD,2025-08-17T11:26:22,Grocery store purchase,Travel
-T213,U001,161.16,USD,2025-09-05T11:26:22,Flight booking,Dining
-T214,U001,466.92,USD,2025-08-10T11:26:22,Electric bill,Groceries
-T215,U001,55.17,USD,2025-06-28T11:26:22,Grocery store purchase,Travel
-T216,U001,237.86,USD,2025-07-18T11:26:22,Electric bill,Utilities
-T217,U001,173.62,USD,2025-07-27T11:26:22,Restaurant dinner,Travel
-T218,U001,454.21,USD,2025-07-09T11:26:22,Movie tickets,Utilities
-T219,U001,476.87,USD,2025-07-30T11:26:22,Flight booking,Travel
-T220,U001,200.38,USD,2025-07-12T11:26:22,Restaurant dinner,Travel
-T221,U001,264.23,USD,2025-08-26T11:26:22,Restaurant dinner,Utilities
-T222,U001,97.52,USD,2025-06-25T11:26:22,Movie tickets,Travel
-T223,U001,463.57,USD,2025-06-21T11:26:22,Grocery store purchase,Groceries
-T224,U001,439.9,USD,2025-09-18T11:26:22,Movie tickets,Utilities
-T225,U001,418.53,USD,2025-09-01T11:26:22,Grocery store purchase,Utilities
-T226,U001,70.16,USD,2025-07-28T11:26:22,Electric bill,Groceries
-T227,U001,168.35,USD,2025-07-31T11:26:22,Grocery store purchase,Travel
-T228,U001,104.9,USD,2025-07-25T11:26:22,Movie tickets,Entertainment
-T229,U001,173.33,USD,2025-08-15T11:26:22,Electric bill,Entertainment
-T230,U001,138.21,USD,2025-07-01T11:26:22,Restaurant dinner,Dining
-T231,U001,320.94,USD,2025-08-17T11:26:22,Movie tickets,Utilities
-T232,U001,91.53,USD,2025-08-07T11:26:22,Flight booking,Travel
-T233,U001,189.85,USD,2025-08-30T11:26:22,Flight booking,Travel
-T234,U001,81.59,USD,2025-07-12T11:26:22,Movie tickets,Travel
-T235,U001,458.73,USD,2025-08-13T11:26:22,Restaurant dinner,Dining
-T236,U001,55.53,USD,2025-08-05T11:26:22,Grocery store purchase,Groceries
-T237,U002,160.17,USD,2025-06-15T11:26:22,Electric bill,Travel
-T238,U002,49.04,USD,2025-09-18T11:26:22,Flight booking,Groceries
-T239,U002,188.42,USD,2025-07-20T11:26:22,Electric bill,Utilities
-T240,U002,466.6,USD,2025-06-23T11:26:22,Electric bill,Utilities
-T241,U002,93.81,USD,2025-08-16T11:26:22,Movie tickets,Entertainment
-T242,U002,175.16,USD,2025-06-19T11:26:22,Movie tickets,Groceries
-T243,U002,404.94,USD,2025-07-21T11:26:22,Grocery store purchase,Utilities
-T244,U002,425.53,USD,2025-09-06T11:26:22,Restaurant dinner,Dining
-T245,U002,349.57,USD,2025-08-06T11:26:22,Electric bill,Travel
-T246,U002,435.15,USD,2025-06-21T11:26:22,Electric bill,Travel
-T247,U002,206.85,USD,2025-08-16T11:26:22,Electric bill,Entertainment
-T248,U002,179.57,USD,2025-08-26T11:26:22,Restaurant dinner,Entertainment
-T249,U002,238.24,USD,2025-07-18T11:26:22,Movie tickets,Groceries
-T250,U002,196.03,USD,2025-07-21T11:26:22,Movie tickets,Groceries
-T251,U002,199.65,USD,2025-08-28T11:26:22,Restaurant dinner,Dining
-T252,U002,397.63,USD,2025-07-18T11:26:22,Flight booking,Travel
-T253,U002,435.65,USD,2025-07-04T11:26:22,Movie tickets,Entertainment
-T254,U002,136.48,USD,2025-08-27T11:26:22,Electric bill,Travel
-T255,U002,492.81,USD,2025-08-28T11:26:22,Electric bill,Dining
-T256,U002,337.02,USD,2025-07-10T11:26:22,Flight booking,Travel
-T257,U002,11.57,USD,2025-06-22T11:26:22,Restaurant dinner,Groceries
-T258,U002,191.72,USD,2025-06-15T11:26:22,Movie tickets,Travel
-T259,U002,310.1,USD,2025-06-30T11:26:22,Flight booking,Travel
-T260,U002,188.27,USD,2025-07-30T11:26:22,Electric bill,Entertainment
-T261,U002,275.22,USD,2025-07-25T11:26:22,Restaurant dinner,Groceries
-T262,U002,213.25,USD,2025-07-27T11:26:22,Movie tickets,Travel
-T263,U002,189.76,USD,2025-07-10T11:26:22,Flight booking,Dining
-T264,U002,304.43,USD,2025-09-09T11:26:22,Grocery store purchase,Dining
-T265,U002,287.77,USD,2025-06-29T11:26:22,Electric bill,Entertainment
-T266,U002,466.11,USD,2025-06-10T11:26:22,Restaurant dinner,Travel
-T267,U002,91.43,USD,2025-09-17T11:26:22,Restaurant dinner,Travel
-T268,U002,386.19,USD,2025-06-23T11:26:22,Movie tickets,Dining
-T269,U002,76.64,USD,2025-07-28T11:26:22,Movie tickets,Utilities
-T270,U002,227.42,USD,2025-08-21T11:26:22,Grocery store purchase,Travel
-T271,U002,184.74,USD,2025-08-13T11:26:22,Flight booking,Utilities
-T272,U002,395.65,USD,2025-07-18T11:26:22,Grocery store purchase,Groceries
-T273,U002,475.04,USD,2025-09-11T11:26:22,Flight booking,Travel
-T274,U002,159.73,USD,2025-09-03T11:26:22,Grocery store purchase,Dining
-T275,U002,416.71,USD,2025-07-01T11:26:22,Grocery store purchase,Utilities
-T276,U002,35.83,USD,2025-07-18T11:26:22,Movie tickets,Groceries
-T277,U002,462.86,USD,2025-06-13T11:26:22,Restaurant dinner,Groceries
-T278,U002,213.66,USD,2025-07-16T11:26:22,Movie tickets,Entertainment
-T279,U002,311.6,USD,2025-07-15T11:26:22,Flight booking,Entertainment
-T280,U002,218.63,USD,2025-07-31T11:26:22,Grocery store purchase,Groceries
-T281,U002,283.02,USD,2025-06-17T11:26:22,Restaurant dinner,Dining
-T282,U002,241.4,USD,2025-07-03T11:26:22,Movie tickets,Groceries
-T283,U002,276.26,USD,2025-08-21T11:26:22,Electric bill,Travel
-T284,U002,357.08,USD,2025-06-11T11:26:22,Movie tickets,Entertainment
-T285,U002,76.02,USD,2025-06-15T11:26:22,Grocery store purchase,Travel
-T286,U002,289.3,USD,2025-09-11T11:26:22,Restaurant dinner,Entertainment
-T287,U002,474.34,USD,2025-07-07T11:26:22,Flight booking,Dining
-T288,U002,161.32,USD,2025-07-14T11:26:22,Grocery store purchase,Travel
-T289,U002,53.66,USD,2025-08-07T11:26:22,Grocery store purchase,Travel
-T290,U002,257.35,USD,2025-06-13T11:26:22,Restaurant dinner,Dining
-T291,U002,177.16,USD,2025-07-24T11:26:22,Electric bill,Groceries
-T292,U002,232.61,USD,2025-07-23T11:26:22,Restaurant dinner,Travel
-T293,U002,342.03,USD,2025-08-01T11:26:22,Grocery store purchase,Travel
-T294,U002,89.83,USD,2025-07-15T11:26:22,Movie tickets,Groceries
-T295,U002,137.46,USD,2025-08-20T11:26:22,Grocery store purchase,Utilities
-T296,U002,202.61,USD,2025-07-13T11:26:22,Grocery store purchase,Travel
-T297,U002,453.27,USD,2025-07-21T11:26:22,Flight booking,Dining
-T298,U002,315.66,USD,2025-08-17T11:26:22,Movie tickets,Utilities
-T299,U002,76.79,USD,2025-08-18T11:26:22,Flight booking,Entertainment
-T300,U002,155.07,USD,2025-07-25T11:26:22,Restaurant dinner,Utilities
-T301,U002,159.65,USD,2025-07-02T11:26:22,Movie tickets,Utilities
-T302,U002,156.52,USD,2025-08-18T11:26:22,Restaurant dinner,Travel
-T303,U002,277.12,USD,2025-07-24T11:26:22,Restaurant dinner,Groceries
-T304,U002,355.77,USD,2025-08-19T11:26:22,Restaurant dinner,Entertainment
-T305,U002,115.59,USD,2025-08-21T11:26:22,Grocery store purchase,Groceries
-T306,U002,124.33,USD,2025-08-31T11:26:22,Electric bill,Entertainment
-T307,U002,326.42,USD,2025-06-17T11:26:22,Electric bill,Groceries
-T308,U002,345.22,USD,2025-06-12T11:26:22,Restaurant dinner,Groceries
-T309,U002,122.47,USD,2025-07-19T11:26:22,Movie tickets,Utilities
-T310,U002,133.47,USD,2025-06-18T11:26:22,Movie tickets,Travel
-T311,U002,66.71,USD,2025-09-16T11:26:22,Restaurant dinner,Dining
-T312,U002,249.66,USD,2025-09-16T11:26:22,Movie tickets,Dining
-T313,U002,37.77,USD,2025-08-11T11:26:22,Electric bill,Dining
-T314,U002,260.15,USD,2025-08-02T11:26:22,Grocery store purchase,Travel
-T315,U002,367.37,USD,2025-08-15T11:26:22,Grocery store purchase,Utilities
-T316,U002,286.12,USD,2025-09-16T11:26:22,Restaurant dinner,Dining
-T317,U002,466.16,USD,2025-07-17T11:26:22,Grocery store purchase,Travel
-T318,U002,80.11,USD,2025-06-24T11:26:22,Movie tickets,Groceries
-T319,U002,171.38,USD,2025-08-31T11:26:22,Restaurant dinner,Utilities
-T320,U002,54.86,USD,2025-06-25T11:26:22,Movie tickets,Groceries
-T321,U002,282.76,USD,2025-06-20T11:26:22,Movie tickets,Travel
-T322,U002,173.86,USD,2025-06-12T11:26:22,Grocery store purchase,Entertainment
-T323,U002,50.07,USD,2025-07-20T11:26:22,Electric bill,Groceries
-T324,U002,156.76,USD,2025-08-31T11:26:22,Restaurant dinner,Dining
-T325,U002,460.13,USD,2025-08-09T11:26:22,Electric bill,Entertainment
-T326,U002,88.28,USD,2025-08-13T11:26:22,Movie tickets,Dining
-T327,U002,125.29,USD,2025-07-27T11:26:22,Electric bill,Entertainment
-T328,U002,208.3,USD,2025-08-09T11:26:22,Movie tickets,Dining
-T329,U002,252.71,USD,2025-07-31T11:26:22,Grocery store purchase,Groceries
-T330,U002,438.57,USD,2025-06-18T11:26:22,Electric bill,Groceries
-T331,U002,244.65,USD,2025-06-14T11:26:22,Electric bill,Utilities
-T332,U002,418.48,USD,2025-07-13T11:26:22,Movie tickets,Utilities
-T333,U002,287.98,USD,2025-09-10T11:26:22,Grocery store purchase,Utilities
-T334,U002,389.63,USD,2025-09-09T11:26:22,Grocery store purchase,Travel
-T335,U002,272.25,USD,2025-06-25T11:26:22,Grocery store purchase,Entertainment
-T336,U002,148.62,USD,2025-06-19T11:26:22,Movie tickets,Entertainment
-T337,U002,16.37,USD,2025-07-31T11:26:22,Grocery store purchase,Travel
-T338,U002,473.46,USD,2025-08-07T11:26:22,Electric bill,Travel
-T339,U002,172.31,USD,2025-08-28T11:26:22,Flight booking,Groceries
-T340,U002,259.43,USD,2025-08-14T11:26:22,Flight booking,Utilities
-T341,U002,83.95,USD,2025-09-10T11:26:22,Electric bill,Groceries
-T342,U002,363.99,USD,2025-06-27T11:26:22,Restaurant dinner,Dining
-T343,U002,425.1,USD,2025-07-28T11:26:22,Grocery store purchase,Entertainment
-T344,U002,284.84,USD,2025-06-20T11:26:22,Movie tickets,Travel
-T345,U002,471.75,USD,2025-07-17T11:26:22,Grocery store purchase,Entertainment
-T346,U002,40.03,USD,2025-06-27T11:26:22,Restaurant dinner,Travel
-T347,U002,203.58,USD,2025-07-12T11:26:22,Restaurant dinner,Travel
-T348,U002,377.62,USD,2025-06-23T11:26:22,Movie tickets,Groceries
-T349,U002,93.38,USD,2025-07-24T11:26:22,Restaurant dinner,Utilities
-T350,U002,247.95,USD,2025-07-31T11:26:22,Grocery store purchase,Entertainment
-T351,U002,484.63,USD,2025-08-23T11:26:22,Flight booking,Travel
-T352,U002,385.74,USD,2025-09-12T11:26:22,Grocery store purchase,Utilities
-T353,U002,415.11,USD,2025-08-16T11:26:22,Grocery store purchase,Dining
-T354,U002,221.83,USD,2025-08-21T11:26:22,Restaurant dinner,Entertainment
-T355,U002,16.47,USD,2025-08-03T11:26:22,Restaurant dinner,Dining
-T356,U002,293.03,USD,2025-09-15T11:26:22,Flight booking,Groceries
-T357,U002,191.14,USD,2025-07-27T11:26:22,Restaurant dinner,Entertainment
-T358,U002,470.14,USD,2025-08-09T11:26:22,Restaurant dinner,Groceries
-T359,U002,180.68,USD,2025-07-28T11:26:22,Flight booking,Dining
-T360,U002,70.41,USD,2025-06-14T11:26:22,Movie tickets,Utilities
-T361,U002,344.39,USD,2025-07-04T11:26:22,Grocery store purchase,Travel
-T362,U002,267.0,USD,2025-07-07T11:26:22,Electric bill,Entertainment
-T363,U002,472.25,USD,2025-09-04T11:26:22,Restaurant dinner,Groceries
-T364,U002,302.88,USD,2025-07-14T11:26:22,Grocery store purchase,Utilities
-T365,U002,107.27,USD,2025-06-13T11:26:22,Movie tickets,Utilities
-T366,U002,458.41,USD,2025-07-09T11:26:22,Electric bill,Entertainment
-T367,U002,438.69,USD,2025-08-22T11:26:22,Grocery store purchase,Dining
-T368,U002,109.21,USD,2025-07-11T11:26:22,Restaurant dinner,Travel
-T369,U002,129.11,USD,2025-09-09T11:26:22,Restaurant dinner,Travel
-T370,U002,34.72,USD,2025-08-18T11:26:22,Restaurant dinner,Dining
-T371,U002,248.02,USD,2025-08-12T11:26:22,Restaurant dinner,Travel
-T372,U002,26.3,USD,2025-07-17T11:26:22,Movie tickets,Utilities
-T373,U002,196.39,USD,2025-08-24T11:26:22,Electric bill,Entertainment
-T374,U002,167.22,USD,2025-07-01T11:26:22,Grocery store purchase,Entertainment
-T375,U002,328.44,USD,2025-07-20T11:26:22,Electric bill,Dining
-T376,U002,455.04,USD,2025-06-11T11:26:22,Grocery store purchase,Groceries
-T377,U002,193.92,USD,2025-09-18T11:26:22,Flight booking,Dining
-T378,U002,55.46,USD,2025-08-04T11:26:22,Movie tickets,Utilities
-T379,U002,303.02,USD,2025-07-05T11:26:22,Flight booking,Dining
-T380,U002,442.2,USD,2025-08-13T11:26:22,Flight booking,Entertainment
-T381,U002,16.57,USD,2025-09-12T11:26:22,Grocery store purchase,Travel
-T382,U002,493.43,USD,2025-08-22T11:26:22,Restaurant dinner,Utilities
-T383,U002,106.15,USD,2025-07-28T11:26:22,Grocery store purchase,Travel
-T384,U002,142.93,USD,2025-07-23T11:26:22,Restaurant dinner,Travel
-T385,U002,96.83,USD,2025-08-03T11:26:22,Restaurant dinner,Utilities
-T386,U002,284.41,USD,2025-07-25T11:26:22,Grocery store purchase,Dining
-T387,U002,186.82,USD,2025-06-26T11:26:22,Restaurant dinner,Utilities
-T388,U002,210.0,USD,2025-07-18T11:26:22,Electric bill,Utilities
-T389,U002,239.98,USD,2025-08-26T11:26:22,Restaurant dinner,Dining
-T390,U002,14.75,USD,2025-08-04T11:26:22,Grocery store purchase,Dining
-T391,U002,444.39,USD,2025-08-14T11:26:22,Movie tickets,Entertainment
-T392,U002,353.22,USD,2025-07-03T11:26:22,Movie tickets,Dining
-T393,U002,129.48,USD,2025-06-15T11:26:22,Grocery store purchase,Utilities
-T394,U002,60.39,USD,2025-09-18T11:26:22,Flight booking,Groceries
-T395,U002,155.95,USD,2025-08-08T11:26:22,Restaurant dinner,Utilities
-T396,U002,440.68,USD,2025-06-11T11:26:22,Grocery store purchase,Utilities
-T397,U002,26.53,USD,2025-09-06T11:26:22,Grocery store purchase,Dining
-T398,U002,246.53,USD,2025-08-15T11:26:22,Movie tickets,Utilities
-T399,U002,367.01,USD,2025-07-05T11:26:22,Flight booking,Travel
-T400,U002,65.03,USD,2025-06-20T11:26:22,Restaurant dinner,Groceries
-T401,U002,415.21,USD,2025-06-30T11:26:22,Movie tickets,Utilities
-T402,U002,405.47,USD,2025-06-15T11:26:22,Movie tickets,Dining
-T403,U002,207.24,USD,2025-08-06T11:26:22,Movie tickets,Entertainment
-T404,U002,280.32,USD,2025-06-24T11:26:22,Restaurant dinner,Entertainment
-T405,U002,277.45,USD,2025-08-05T11:26:22,Electric bill,Utilities
-T406,U002,381.51,USD,2025-07-16T11:26:22,Grocery store purchase,Utilities
-T407,U002,109.37,USD,2025-08-19T11:26:22,Electric bill,Groceries
-T408,U002,381.27,USD,2025-08-21T11:26:22,Grocery store purchase,Dining
-T409,U002,101.51,USD,2025-08-30T11:26:22,Restaurant dinner,Utilities
-T410,U002,231.19,USD,2025-06-18T11:26:22,Movie tickets,Entertainment
-T411,U002,71.97,USD,2025-09-12T11:26:22,Electric bill,Entertainment
-T412,U002,397.8,USD,2025-06-14T11:26:22,Grocery store purchase,Dining
-T413,U002,105.08,USD,2025-07-11T11:26:22,Restaurant dinner,Groceries
-T414,U002,28.42,USD,2025-06-26T11:26:22,Movie tickets,Entertainment
-T415,U002,363.49,USD,2025-09-14T11:26:22,Restaurant dinner,Dining
-T416,U002,191.49,USD,2025-06-24T11:26:22,Movie tickets,Utilities
-T417,U002,309.29,USD,2025-06-30T11:26:22,Grocery store purchase,Entertainment
-T418,U002,11.97,USD,2025-08-04T11:26:22,Restaurant dinner,Groceries
-T419,U002,184.58,USD,2025-07-31T11:26:22,Flight booking,Utilities
-T420,U002,92.16,USD,2025-09-05T11:26:22,Restaurant dinner,Entertainment
-T421,U002,258.83,USD,2025-07-02T11:26:22,Grocery store purchase,Groceries
-T422,U002,86.3,USD,2025-06-17T11:26:22,Grocery store purchase,Utilities
-T423,U002,31.95,USD,2025-08-28T11:26:22,Movie tickets,Groceries
-T424,U002,62.97,USD,2025-07-25T11:26:22,Restaurant dinner,Utilities
-T425,U002,191.48,USD,2025-07-24T11:26:22,Flight booking,Dining
-T426,U002,487.21,USD,2025-07-22T11:26:22,Grocery store purchase,Groceries
-T427,U002,21.04,USD,2025-08-13T11:26:22,Flight booking,Groceries
-T428,U002,468.33,USD,2025-06-19T11:26:22,Movie tickets,Groceries
-T429,U002,242.43,USD,2025-08-14T11:26:22,Restaurant dinner,Dining
-T430,U002,56.98,USD,2025-06-14T11:26:22,Flight booking,Groceries
-T431,U002,414.64,USD,2025-06-10T11:26:22,Grocery store purchase,Travel
-T432,U002,256.95,USD,2025-07-20T11:26:22,Movie tickets,Utilities
-T433,U002,143.24,USD,2025-06-19T11:26:22,Flight booking,Entertainment
-T434,U002,336.66,USD,2025-07-19T11:26:22,Flight booking,Dining
-T435,U002,29.17,USD,2025-09-12T11:26:22,Grocery store purchase,Utilities
-T436,U002,454.35,USD,2025-08-02T11:26:22,Grocery store purchase,Entertainment
-T437,U002,40.16,USD,2025-07-16T11:26:22,Flight booking,Groceries
-T438,U002,133.16,USD,2025-06-23T11:26:22,Grocery store purchase,Entertainment
-T439,U002,408.7,USD,2025-07-24T11:26:22,Flight booking,Dining
-T440,U002,445.4,USD,2025-08-25T11:26:22,Flight booking,Groceries
-T441,U002,366.23,USD,2025-07-13T11:26:22,Electric bill,Entertainment
-T442,U002,262.49,USD,2025-07-09T11:26:22,Restaurant dinner,Entertainment
-T443,U002,407.13,USD,2025-06-23T11:26:22,Flight booking,Utilities
-T444,U002,440.8,USD,2025-06-27T11:26:22,Electric bill,Dining
-T445,U002,65.73,USD,2025-08-11T11:26:22,Electric bill,Travel
-T446,U002,431.48,USD,2025-09-18T11:26:22,Electric bill,Utilities
-T447,U003,149.14,USD,2025-08-01T11:26:22,Flight booking,Utilities
-T448,U003,107.34,USD,2025-06-16T11:26:22,Restaurant dinner,Groceries
-T449,U003,450.27,USD,2025-07-18T11:26:22,Electric bill,Utilities
-T450,U003,338.76,USD,2025-07-11T11:26:22,Grocery store purchase,Travel
-T451,U003,246.64,USD,2025-09-07T11:26:22,Electric bill,Entertainment
-T452,U003,256.02,USD,2025-06-18T11:26:22,Electric bill,Dining
-T453,U003,356.94,USD,2025-06-13T11:26:22,Electric bill,Travel
-T454,U003,115.38,USD,2025-07-14T11:26:22,Electric bill,Dining
-T455,U003,74.16,USD,2025-09-14T11:26:22,Restaurant dinner,Utilities
-T456,U003,291.94,USD,2025-07-26T11:26:22,Movie tickets,Dining
-T457,U003,180.89,USD,2025-06-18T11:26:22,Restaurant dinner,Groceries
-T458,U003,46.0,USD,2025-09-09T11:26:22,Flight booking,Dining
-T459,U003,377.83,USD,2025-07-04T11:26:22,Restaurant dinner,Groceries
-T460,U003,112.0,USD,2025-07-10T11:26:22,Flight booking,Groceries
-T461,U003,433.25,USD,2025-06-13T11:26:22,Restaurant dinner,Entertainment
-T462,U003,454.13,USD,2025-07-28T11:26:22,Electric bill,Travel
-T463,U003,153.2,USD,2025-08-27T11:26:22,Flight booking,Travel
-T464,U003,297.14,USD,2025-08-03T11:26:22,Electric bill,Travel
-T465,U003,241.9,USD,2025-08-25T11:26:22,Restaurant dinner,Utilities
-T466,U003,231.98,USD,2025-06-12T11:26:22,Movie tickets,Travel
-T467,U003,207.33,USD,2025-09-01T11:26:22,Electric bill,Groceries
-T468,U003,457.57,USD,2025-08-19T11:26:22,Grocery store purchase,Utilities
-T469,U003,421.1,USD,2025-09-18T11:26:22,Restaurant dinner,Groceries
-T470,U003,287.02,USD,2025-06-26T11:26:22,Movie tickets,Utilities
-T471,U003,136.16,USD,2025-09-12T11:26:22,Restaurant dinner,Groceries
-T472,U003,299.83,USD,2025-06-19T11:26:22,Flight booking,Entertainment
-T473,U003,321.57,USD,2025-08-08T11:26:22,Electric bill,Dining
-T474,U003,199.81,USD,2025-09-09T11:26:22,Restaurant dinner,Entertainment
-T475,U003,401.12,USD,2025-07-13T11:26:22,Electric bill,Travel
-T476,U003,490.18,USD,2025-09-17T11:26:22,Movie tickets,Entertainment
-T477,U003,88.91,USD,2025-06-24T11:26:22,Restaurant dinner,Groceries
-T478,U003,430.02,USD,2025-07-21T11:26:22,Grocery store purchase,Groceries
-T479,U003,225.09,USD,2025-06-20T11:26:22,Movie tickets,Entertainment
-T480,U003,280.39,USD,2025-07-25T11:26:22,Movie tickets,Dining
-T481,U003,368.48,USD,2025-06-20T11:26:22,Restaurant dinner,Entertainment
-T482,U003,319.82,USD,2025-06-14T11:26:22,Electric bill,Groceries
-T483,U003,107.4,USD,2025-07-15T11:26:22,Flight booking,Groceries
-T484,U003,470.86,USD,2025-08-10T11:26:22,Flight booking,Utilities
-T485,U003,171.8,USD,2025-08-20T11:26:22,Movie tickets,Dining
-T486,U003,450.38,USD,2025-09-16T11:26:22,Restaurant dinner,Utilities
-T487,U003,207.37,USD,2025-08-18T11:26:22,Grocery store purchase,Utilities
-T488,U003,47.85,USD,2025-09-11T11:26:22,Movie tickets,Utilities
-T489,U003,127.46,USD,2025-08-28T11:26:22,Flight booking,Utilities
-T490,U003,324.59,USD,2025-08-25T11:26:22,Restaurant dinner,Groceries
+T001,U001,204.7,USD,2025-08-23T13:33:45,Electric bill,Groceries
+T002,U001,210.69,USD,2025-08-25T13:33:45,Grocery store purchase,Entertainment
+T003,U001,384.48,USD,2025-07-26T13:33:45,Restaurant dinner,Travel
+T004,U001,472.27,USD,2025-10-09T13:33:45,Grocery store purchase,Utilities
+T005,U001,280.59,USD,2025-10-12T13:33:45,Flight booking,Dining
+T006,U001,87.43,USD,2025-08-23T13:33:45,Electric bill,Entertainment
+T007,U001,493.69,USD,2025-10-09T13:33:45,Movie tickets,Dining
+T008,U001,238.1,USD,2025-09-07T13:33:45,Grocery store purchase,Groceries
+T009,U001,269.51,USD,2025-09-25T13:33:45,Restaurant dinner,Dining
+T010,U001,178.42,USD,2025-08-05T13:33:45,Flight booking,Utilities
+T011,U001,304.34,USD,2025-09-06T13:33:45,Movie tickets,Travel
+T012,U001,114.3,USD,2025-09-04T13:33:45,Electric bill,Entertainment
+T013,U001,133.99,USD,2025-08-27T13:33:45,Flight booking,Entertainment
+T014,U001,47.16,USD,2025-08-01T13:33:45,Grocery store purchase,Utilities
+T015,U001,164.18,USD,2025-09-01T13:33:45,Electric bill,Utilities
+T016,U001,212.37,USD,2025-09-23T13:33:45,Movie tickets,Entertainment
+T017,U001,325.13,USD,2025-07-24T13:33:45,Restaurant dinner,Utilities
+T018,U001,83.95,USD,2025-08-28T13:33:45,Flight booking,Entertainment
+T019,U001,161.7,USD,2025-10-25T13:33:45,Flight booking,Entertainment
+T020,U001,347.68,USD,2025-09-28T13:33:45,Restaurant dinner,Groceries
+T021,U001,139.2,USD,2025-10-12T13:33:45,Flight booking,Dining
+T022,U001,496.23,USD,2025-08-04T13:33:45,Grocery store purchase,Entertainment
+T023,U001,219.58,USD,2025-09-26T13:33:45,Electric bill,Utilities
+T024,U001,42.25,USD,2025-07-30T13:33:45,Electric bill,Dining
+T025,U001,336.99,USD,2025-08-07T13:33:45,Electric bill,Dining
+T026,U001,326.78,USD,2025-10-14T13:33:45,Movie tickets,Utilities
+T027,U001,265.96,USD,2025-09-17T13:33:45,Electric bill,Dining
+T028,U001,356.13,USD,2025-09-08T13:33:45,Grocery store purchase,Travel
+T029,U001,400.91,USD,2025-09-24T13:33:45,Electric bill,Utilities
+T030,U001,61.19,USD,2025-10-15T13:33:45,Movie tickets,Dining
+T031,U001,316.28,USD,2025-10-03T13:33:45,Flight booking,Utilities
+T032,U001,23.44,USD,2025-08-30T13:33:45,Flight booking,Utilities
+T033,U001,271.64,USD,2025-08-22T13:33:45,Grocery store purchase,Dining
+T034,U001,150.01,USD,2025-07-29T13:33:45,Grocery store purchase,Utilities
+T035,U001,281.74,USD,2025-09-03T13:33:45,Movie tickets,Travel
+T036,U001,29.79,USD,2025-08-06T13:33:45,Movie tickets,Entertainment
+T037,U001,232.48,USD,2025-08-22T13:33:45,Flight booking,Groceries
+T038,U001,347.42,USD,2025-10-27T13:33:45,Restaurant dinner,Utilities
+T039,U001,71.67,USD,2025-08-13T13:33:45,Movie tickets,Groceries
+T040,U001,87.21,USD,2025-10-02T13:33:45,Flight booking,Dining
+T041,U001,398.44,USD,2025-08-02T13:33:45,Flight booking,Travel
+T042,U001,444.02,USD,2025-09-18T13:33:45,Movie tickets,Dining
+T043,U001,407.51,USD,2025-09-14T13:33:45,Flight booking,Groceries
+T044,U001,387.74,USD,2025-08-07T13:33:45,Movie tickets,Entertainment
+T045,U001,328.86,USD,2025-10-08T13:33:45,Flight booking,Utilities
+T046,U001,332.35,USD,2025-07-29T13:33:45,Movie tickets,Dining
+T047,U001,28.01,USD,2025-10-19T13:33:45,Flight booking,Dining
+T048,U001,97.15,USD,2025-08-07T13:33:45,Grocery store purchase,Utilities
+T049,U001,352.24,USD,2025-08-27T13:33:45,Movie tickets,Groceries
+T050,U001,491.11,USD,2025-09-03T13:33:45,Movie tickets,Travel
+T051,U001,157.4,USD,2025-10-11T13:33:45,Movie tickets,Utilities
+T052,U001,14.48,USD,2025-09-01T13:33:45,Restaurant dinner,Utilities
+T053,U001,167.92,USD,2025-09-21T13:33:45,Movie tickets,Entertainment
+T054,U001,224.57,USD,2025-10-20T13:33:45,Movie tickets,Groceries
+T055,U001,433.02,USD,2025-10-01T13:33:45,Electric bill,Dining
+T056,U001,213.09,USD,2025-10-06T13:33:45,Movie tickets,Utilities
+T057,U001,385.68,USD,2025-10-12T13:33:45,Flight booking,Groceries
+T058,U001,171.55,USD,2025-07-23T13:33:45,Flight booking,Travel
+T059,U001,450.34,USD,2025-08-22T13:33:45,Grocery store purchase,Dining
+T060,U001,96.59,USD,2025-09-15T13:33:45,Restaurant dinner,Travel
+T061,U001,123.41,USD,2025-08-12T13:33:45,Grocery store purchase,Travel
+T062,U001,417.27,USD,2025-09-23T13:33:45,Flight booking,Travel
+T063,U001,387.34,USD,2025-10-20T13:33:45,Electric bill,Entertainment
+T064,U001,175.29,USD,2025-08-28T13:33:45,Restaurant dinner,Dining
+T065,U001,19.09,USD,2025-07-25T13:33:45,Grocery store purchase,Groceries
+T066,U001,248.29,USD,2025-08-23T13:33:45,Electric bill,Groceries
+T067,U001,271.85,USD,2025-09-02T13:33:45,Flight booking,Travel
+T068,U001,328.76,USD,2025-09-26T13:33:45,Flight booking,Dining
+T069,U001,191.11,USD,2025-07-22T13:33:45,Grocery store purchase,Entertainment
+T070,U001,294.19,USD,2025-08-06T13:33:45,Flight booking,Dining
+T071,U001,165.5,USD,2025-09-05T13:33:45,Restaurant dinner,Travel
+T072,U001,336.61,USD,2025-09-01T13:33:45,Grocery store purchase,Travel
+T073,U001,307.88,USD,2025-09-08T13:33:45,Flight booking,Dining
+T074,U001,378.49,USD,2025-09-18T13:33:45,Movie tickets,Utilities
+T075,U001,44.62,USD,2025-08-21T13:33:45,Movie tickets,Travel
+T076,U001,363.31,USD,2025-09-05T13:33:45,Grocery store purchase,Entertainment
+T077,U001,15.08,USD,2025-07-25T13:33:45,Flight booking,Dining
+T078,U001,336.74,USD,2025-09-03T13:33:45,Restaurant dinner,Utilities
+T079,U001,119.82,USD,2025-09-15T13:33:45,Electric bill,Travel
+T080,U001,485.39,USD,2025-08-26T13:33:45,Electric bill,Entertainment
+T081,U001,220.05,USD,2025-10-21T13:33:45,Electric bill,Utilities
+T082,U001,388.0,USD,2025-08-19T13:33:45,Electric bill,Groceries
+T083,U001,46.13,USD,2025-10-24T13:33:45,Flight booking,Travel
+T084,U001,403.73,USD,2025-08-31T13:33:45,Grocery store purchase,Groceries
+T085,U001,479.09,USD,2025-09-09T13:33:45,Flight booking,Groceries
+T086,U001,262.21,USD,2025-09-15T13:33:45,Movie tickets,Groceries
+T087,U001,270.3,USD,2025-10-04T13:33:45,Restaurant dinner,Travel
+T088,U001,396.51,USD,2025-10-26T13:33:45,Electric bill,Groceries
+T089,U001,67.82,USD,2025-10-17T13:33:45,Flight booking,Utilities
+T090,U001,271.81,USD,2025-07-30T13:33:45,Movie tickets,Travel
+T091,U001,48.51,USD,2025-09-28T13:33:45,Flight booking,Entertainment
+T092,U001,375.63,USD,2025-09-12T13:33:45,Grocery store purchase,Dining
+T093,U001,279.17,USD,2025-10-02T13:33:45,Movie tickets,Utilities
+T094,U001,294.68,USD,2025-09-21T13:33:45,Grocery store purchase,Dining
+T095,U001,60.93,USD,2025-09-22T13:33:45,Electric bill,Travel
+T096,U002,137.19,USD,2025-07-30T13:33:45,Flight booking,Dining
+T097,U002,411.36,USD,2025-07-29T13:33:45,Grocery store purchase,Groceries
+T098,U002,384.79,USD,2025-09-27T13:33:45,Movie tickets,Groceries
+T099,U002,459.37,USD,2025-09-16T13:33:45,Restaurant dinner,Entertainment
+T100,U002,375.55,USD,2025-08-16T13:33:45,Restaurant dinner,Utilities
+T101,U002,255.86,USD,2025-10-20T13:33:45,Electric bill,Dining
+T102,U002,59.34,USD,2025-09-17T13:33:45,Flight booking,Entertainment
+T103,U002,495.85,USD,2025-10-23T13:33:45,Grocery store purchase,Utilities
+T104,U002,204.19,USD,2025-08-14T13:33:45,Flight booking,Dining
+T105,U002,275.29,USD,2025-08-22T13:33:45,Flight booking,Utilities
+T106,U002,66.15,USD,2025-10-28T13:33:45,Grocery store purchase,Dining
+T107,U002,479.28,USD,2025-10-18T13:33:45,Electric bill,Dining
+T108,U002,175.29,USD,2025-10-27T13:33:45,Grocery store purchase,Dining
+T109,U002,268.29,USD,2025-08-02T13:33:45,Restaurant dinner,Groceries
+T110,U002,403.56,USD,2025-08-04T13:33:45,Restaurant dinner,Travel
+T111,U002,33.17,USD,2025-07-25T13:33:45,Grocery store purchase,Entertainment
+T112,U002,158.49,USD,2025-08-29T13:33:45,Movie tickets,Groceries
+T113,U002,447.07,USD,2025-09-16T13:33:45,Movie tickets,Travel
+T114,U002,253.27,USD,2025-09-28T13:33:45,Flight booking,Groceries
+T115,U002,197.81,USD,2025-08-10T13:33:45,Flight booking,Dining
+T116,U002,157.69,USD,2025-10-08T13:33:45,Movie tickets,Dining
+T117,U002,394.86,USD,2025-10-23T13:33:45,Flight booking,Dining
+T118,U002,231.83,USD,2025-10-23T13:33:45,Electric bill,Entertainment
+T119,U002,367.89,USD,2025-08-02T13:33:45,Flight booking,Dining
+T120,U002,24.73,USD,2025-10-23T13:33:45,Restaurant dinner,Dining
+T121,U002,400.64,USD,2025-08-17T13:33:45,Electric bill,Entertainment
+T122,U002,236.7,USD,2025-08-15T13:33:45,Restaurant dinner,Travel
+T123,U002,351.23,USD,2025-10-20T13:33:45,Grocery store purchase,Travel
+T124,U002,122.28,USD,2025-09-05T13:33:45,Electric bill,Entertainment
+T125,U002,134.16,USD,2025-08-24T13:33:45,Electric bill,Travel
+T126,U002,151.17,USD,2025-10-27T13:33:45,Restaurant dinner,Dining
+T127,U002,470.25,USD,2025-10-02T13:33:45,Electric bill,Dining
+T128,U002,120.85,USD,2025-09-19T13:33:45,Restaurant dinner,Travel
+T129,U002,36.72,USD,2025-08-23T13:33:45,Electric bill,Dining
+T130,U002,406.88,USD,2025-10-08T13:33:45,Restaurant dinner,Utilities
+T131,U002,461.14,USD,2025-07-30T13:33:45,Flight booking,Entertainment
+T132,U002,212.93,USD,2025-10-13T13:33:45,Electric bill,Utilities
+T133,U002,233.13,USD,2025-09-13T13:33:45,Restaurant dinner,Utilities
+T134,U002,472.66,USD,2025-09-24T13:33:45,Electric bill,Groceries
+T135,U002,41.38,USD,2025-08-05T13:33:45,Movie tickets,Utilities
+T136,U002,362.93,USD,2025-09-19T13:33:45,Flight booking,Groceries
+T137,U002,256.44,USD,2025-08-06T13:33:45,Electric bill,Groceries
+T138,U002,178.56,USD,2025-10-02T13:33:45,Flight booking,Travel
+T139,U002,156.24,USD,2025-10-20T13:33:45,Movie tickets,Travel
+T140,U002,174.78,USD,2025-10-23T13:33:45,Grocery store purchase,Groceries
+T141,U002,300.42,USD,2025-09-23T13:33:45,Grocery store purchase,Entertainment
+T142,U002,252.13,USD,2025-10-20T13:33:45,Grocery store purchase,Groceries
+T143,U002,415.06,USD,2025-10-22T13:33:45,Grocery store purchase,Groceries
+T144,U002,134.29,USD,2025-09-27T13:33:45,Movie tickets,Travel
+T145,U002,414.43,USD,2025-08-12T13:33:45,Flight booking,Travel
+T146,U002,443.65,USD,2025-09-04T13:33:45,Electric bill,Dining
+T147,U002,45.45,USD,2025-08-27T13:33:45,Grocery store purchase,Travel
+T148,U002,182.04,USD,2025-09-23T13:33:45,Restaurant dinner,Entertainment
+T149,U002,450.34,USD,2025-09-07T13:33:45,Electric bill,Groceries
+T150,U002,40.71,USD,2025-07-30T13:33:45,Restaurant dinner,Dining
+T151,U002,269.36,USD,2025-08-11T13:33:45,Restaurant dinner,Dining
+T152,U002,101.61,USD,2025-09-28T13:33:45,Movie tickets,Entertainment
+T153,U002,408.97,USD,2025-08-22T13:33:45,Restaurant dinner,Travel
+T154,U002,334.17,USD,2025-08-27T13:33:45,Flight booking,Dining
+T155,U002,140.37,USD,2025-09-29T13:33:45,Restaurant dinner,Dining
+T156,U002,40.17,USD,2025-09-11T13:33:45,Grocery store purchase,Dining
+T157,U002,238.91,USD,2025-09-22T13:33:45,Grocery store purchase,Groceries
+T158,U002,123.76,USD,2025-09-19T13:33:45,Movie tickets,Travel
+T159,U002,34.04,USD,2025-10-22T13:33:45,Grocery store purchase,Dining
+T160,U002,186.73,USD,2025-10-09T13:33:45,Flight booking,Groceries
+T161,U002,397.76,USD,2025-10-02T13:33:45,Restaurant dinner,Groceries
+T162,U002,279.19,USD,2025-09-19T13:33:45,Electric bill,Dining
+T163,U002,384.7,USD,2025-08-26T13:33:45,Flight booking,Utilities
+T164,U002,38.87,USD,2025-09-26T13:33:45,Movie tickets,Utilities
+T165,U002,276.45,USD,2025-10-17T13:33:45,Movie tickets,Groceries
+T166,U002,349.53,USD,2025-09-04T13:33:45,Movie tickets,Entertainment
+T167,U002,108.08,USD,2025-10-03T13:33:45,Grocery store purchase,Travel
+T168,U002,373.85,USD,2025-10-20T13:33:45,Restaurant dinner,Groceries
+T169,U002,159.34,USD,2025-09-25T13:33:45,Movie tickets,Entertainment
+T170,U002,63.03,USD,2025-10-01T13:33:45,Electric bill,Dining
+T171,U002,212.93,USD,2025-08-23T13:33:45,Electric bill,Utilities
+T172,U002,337.59,USD,2025-10-17T13:33:45,Restaurant dinner,Dining
+T173,U002,384.74,USD,2025-09-24T13:33:45,Grocery store purchase,Groceries
+T174,U002,308.24,USD,2025-09-01T13:33:45,Flight booking,Utilities
+T175,U002,305.74,USD,2025-08-01T13:33:45,Flight booking,Groceries
+T176,U002,479.46,USD,2025-09-21T13:33:45,Electric bill,Groceries
+T177,U002,310.68,USD,2025-10-21T13:33:45,Flight booking,Dining
+T178,U002,102.45,USD,2025-08-03T13:33:45,Movie tickets,Entertainment
+T179,U002,80.89,USD,2025-10-04T13:33:45,Grocery store purchase,Travel
+T180,U002,494.85,USD,2025-09-04T13:33:45,Restaurant dinner,Travel
+T181,U002,322.35,USD,2025-10-20T13:33:45,Grocery store purchase,Entertainment
+T182,U002,315.04,USD,2025-08-01T13:33:45,Restaurant dinner,Entertainment
+T183,U002,58.93,USD,2025-09-10T13:33:45,Electric bill,Travel
+T184,U002,179.43,USD,2025-10-20T13:33:45,Movie tickets,Groceries
+T185,U002,91.75,USD,2025-08-16T13:33:45,Electric bill,Travel
+T186,U002,362.65,USD,2025-09-25T13:33:45,Grocery store purchase,Utilities
+T187,U002,77.37,USD,2025-10-14T13:33:45,Restaurant dinner,Dining
+T188,U002,166.08,USD,2025-08-06T13:33:45,Electric bill,Utilities
+T189,U002,327.15,USD,2025-08-24T13:33:45,Movie tickets,Entertainment
+T190,U002,185.33,USD,2025-07-27T13:33:45,Restaurant dinner,Travel
+T191,U002,490.33,USD,2025-08-30T13:33:45,Restaurant dinner,Travel
+T192,U002,176.61,USD,2025-10-21T13:33:45,Electric bill,Dining
+T193,U002,343.3,USD,2025-08-11T13:33:45,Flight booking,Groceries
+T194,U002,341.9,USD,2025-07-26T13:33:45,Flight booking,Dining
+T195,U002,208.59,USD,2025-08-13T13:33:45,Electric bill,Dining
+T196,U002,413.84,USD,2025-08-08T13:33:45,Grocery store purchase,Travel
+T197,U002,242.03,USD,2025-09-12T13:33:45,Grocery store purchase,Dining
+T198,U002,389.81,USD,2025-09-16T13:33:45,Grocery store purchase,Dining
+T199,U002,316.42,USD,2025-09-16T13:33:45,Restaurant dinner,Travel
+T200,U002,116.67,USD,2025-10-20T13:33:45,Grocery store purchase,Entertainment
+T201,U002,377.09,USD,2025-07-26T13:33:45,Flight booking,Utilities
+T202,U002,21.08,USD,2025-08-05T13:33:45,Movie tickets,Utilities
+T203,U002,418.21,USD,2025-08-06T13:33:45,Flight booking,Dining
+T204,U002,204.45,USD,2025-07-22T13:33:45,Electric bill,Travel
+T205,U002,28.8,USD,2025-09-14T13:33:45,Movie tickets,Utilities
+T206,U002,230.85,USD,2025-08-23T13:33:45,Movie tickets,Utilities
+T207,U002,114.43,USD,2025-08-05T13:33:45,Restaurant dinner,Groceries
+T208,U002,398.63,USD,2025-10-02T13:33:45,Restaurant dinner,Travel
+T209,U002,457.49,USD,2025-10-19T13:33:45,Restaurant dinner,Travel
+T210,U002,318.73,USD,2025-09-06T13:33:45,Restaurant dinner,Entertainment
+T211,U002,309.01,USD,2025-10-05T13:33:45,Restaurant dinner,Dining
+T212,U002,199.27,USD,2025-10-30T13:33:45,Movie tickets,Entertainment
+T213,U002,210.54,USD,2025-09-08T13:33:45,Movie tickets,Entertainment
+T214,U002,27.41,USD,2025-09-10T13:33:45,Grocery store purchase,Groceries
+T215,U002,35.77,USD,2025-08-26T13:33:45,Movie tickets,Entertainment
+T216,U002,474.42,USD,2025-08-07T13:33:45,Movie tickets,Travel
+T217,U002,37.14,USD,2025-09-11T13:33:45,Movie tickets,Travel
+T218,U002,236.29,USD,2025-10-28T13:33:45,Movie tickets,Travel
+T219,U002,103.61,USD,2025-07-31T13:33:45,Flight booking,Dining
+T220,U002,424.37,USD,2025-08-15T13:33:45,Electric bill,Groceries
+T221,U002,415.75,USD,2025-09-08T13:33:45,Restaurant dinner,Groceries
+T222,U002,394.82,USD,2025-08-09T13:33:45,Flight booking,Utilities
+T223,U002,408.76,USD,2025-09-02T13:33:45,Electric bill,Travel
+T224,U002,140.0,USD,2025-08-08T13:33:45,Restaurant dinner,Entertainment
+T225,U002,293.36,USD,2025-10-27T13:33:45,Flight booking,Dining
+T226,U002,391.77,USD,2025-08-16T13:33:45,Flight booking,Entertainment
+T227,U002,279.11,USD,2025-08-30T13:33:45,Grocery store purchase,Dining
+T228,U002,16.93,USD,2025-08-22T13:33:45,Restaurant dinner,Travel
+T229,U002,178.61,USD,2025-10-07T13:33:45,Flight booking,Entertainment
+T230,U002,33.68,USD,2025-07-26T13:33:45,Flight booking,Entertainment
+T231,U002,95.38,USD,2025-09-22T13:33:45,Grocery store purchase,Dining
+T232,U002,389.98,USD,2025-09-07T13:33:45,Electric bill,Utilities
+T233,U002,223.02,USD,2025-08-25T13:33:45,Flight booking,Dining
+T234,U002,183.88,USD,2025-10-07T13:33:45,Electric bill,Dining
+T235,U002,166.42,USD,2025-10-26T13:33:45,Electric bill,Travel
+T236,U002,203.32,USD,2025-10-07T13:33:45,Flight booking,Travel
+T237,U002,362.2,USD,2025-07-25T13:33:45,Restaurant dinner,Groceries
+T238,U002,409.28,USD,2025-10-09T13:33:45,Restaurant dinner,Travel
+T239,U002,71.48,USD,2025-08-12T13:33:45,Flight booking,Utilities
+T240,U002,19.98,USD,2025-08-06T13:33:45,Movie tickets,Travel
+T241,U002,429.2,USD,2025-09-10T13:33:45,Electric bill,Dining
+T242,U002,367.79,USD,2025-09-19T13:33:45,Electric bill,Utilities
+T243,U002,295.45,USD,2025-09-19T13:33:45,Movie tickets,Utilities
+T244,U002,371.05,USD,2025-08-30T13:33:45,Restaurant dinner,Dining
+T245,U002,268.95,USD,2025-07-27T13:33:45,Grocery store purchase,Dining
+T246,U002,483.72,USD,2025-08-28T13:33:45,Electric bill,Groceries
+T247,U002,381.61,USD,2025-10-22T13:33:45,Movie tickets,Travel
+T248,U002,272.46,USD,2025-10-29T13:33:45,Movie tickets,Travel
+T249,U002,73.09,USD,2025-07-23T13:33:45,Grocery store purchase,Travel
+T250,U002,323.07,USD,2025-09-18T13:33:45,Electric bill,Travel
+T251,U002,473.78,USD,2025-10-17T13:33:45,Movie tickets,Entertainment
+T252,U002,426.74,USD,2025-10-01T13:33:45,Electric bill,Groceries
+T253,U002,262.47,USD,2025-10-14T13:33:45,Grocery store purchase,Entertainment
+T254,U002,224.58,USD,2025-08-16T13:33:45,Movie tickets,Utilities
+T255,U002,175.45,USD,2025-07-23T13:33:45,Restaurant dinner,Travel
+T256,U002,37.85,USD,2025-08-30T13:33:45,Movie tickets,Dining
+T257,U002,75.62,USD,2025-08-25T13:33:45,Electric bill,Utilities
+T258,U002,99.41,USD,2025-07-26T13:33:45,Electric bill,Groceries
+T259,U002,208.63,USD,2025-09-26T13:33:45,Movie tickets,Groceries
+T260,U002,74.35,USD,2025-08-04T13:33:45,Flight booking,Entertainment
+T261,U002,356.62,USD,2025-09-05T13:33:45,Electric bill,Groceries
+T262,U002,258.16,USD,2025-10-04T13:33:45,Restaurant dinner,Dining
+T263,U002,150.12,USD,2025-09-18T13:33:45,Grocery store purchase,Travel
+T264,U002,262.36,USD,2025-10-24T13:33:45,Grocery store purchase,Entertainment
+T265,U003,88.84,USD,2025-09-20T13:33:45,Restaurant dinner,Groceries
+T266,U003,477.05,USD,2025-08-11T13:33:45,Movie tickets,Dining
+T267,U003,423.27,USD,2025-08-28T13:33:45,Grocery store purchase,Dining
+T268,U003,228.34,USD,2025-08-10T13:33:45,Grocery store purchase,Entertainment
+T269,U003,326.95,USD,2025-08-15T13:33:45,Restaurant dinner,Travel
+T270,U003,257.19,USD,2025-08-23T13:33:45,Restaurant dinner,Travel
+T271,U003,236.59,USD,2025-09-30T13:33:45,Grocery store purchase,Utilities
+T272,U003,59.43,USD,2025-08-28T13:33:45,Grocery store purchase,Entertainment
+T273,U003,474.36,USD,2025-09-05T13:33:45,Restaurant dinner,Entertainment
+T274,U003,165.86,USD,2025-07-31T13:33:45,Flight booking,Travel
+T275,U003,395.87,USD,2025-10-26T13:33:45,Restaurant dinner,Entertainment
+T276,U003,468.11,USD,2025-10-24T13:33:45,Grocery store purchase,Groceries
+T277,U003,170.03,USD,2025-09-04T13:33:45,Movie tickets,Utilities
+T278,U003,319.86,USD,2025-10-12T13:33:45,Flight booking,Travel
+T279,U003,229.88,USD,2025-10-05T13:33:45,Restaurant dinner,Groceries
+T280,U003,200.14,USD,2025-09-08T13:33:45,Flight booking,Utilities
+T281,U003,90.28,USD,2025-10-24T13:33:45,Electric bill,Travel
+T282,U003,399.03,USD,2025-09-02T13:33:45,Electric bill,Entertainment
+T283,U003,190.37,USD,2025-09-09T13:33:45,Flight booking,Travel
+T284,U003,170.13,USD,2025-08-29T13:33:45,Electric bill,Dining
+T285,U003,265.5,USD,2025-09-23T13:33:45,Grocery store purchase,Groceries
+T286,U003,411.67,USD,2025-09-04T13:33:45,Electric bill,Travel
+T287,U003,390.43,USD,2025-10-19T13:33:45,Grocery store purchase,Groceries
+T288,U003,310.28,USD,2025-10-04T13:33:45,Restaurant dinner,Travel
+T289,U003,357.35,USD,2025-08-27T13:33:45,Restaurant dinner,Groceries
+T290,U003,216.7,USD,2025-08-09T13:33:45,Restaurant dinner,Entertainment
+T291,U003,163.18,USD,2025-09-01T13:33:45,Movie tickets,Utilities
+T292,U003,473.47,USD,2025-08-16T13:33:45,Flight booking,Groceries
+T293,U003,18.55,USD,2025-08-13T13:33:45,Flight booking,Groceries
+T294,U003,44.78,USD,2025-09-20T13:33:45,Electric bill,Groceries
+T295,U003,338.09,USD,2025-08-09T13:33:45,Electric bill,Dining
+T296,U003,283.04,USD,2025-10-07T13:33:45,Movie tickets,Groceries
+T297,U003,497.43,USD,2025-07-22T13:33:45,Flight booking,Groceries
+T298,U003,259.63,USD,2025-10-08T13:33:45,Flight booking,Entertainment
+T299,U003,78.4,USD,2025-09-15T13:33:45,Movie tickets,Utilities
+T300,U003,121.46,USD,2025-10-29T13:33:45,Grocery store purchase,Utilities
+T301,U003,361.44,USD,2025-09-02T13:33:45,Flight booking,Entertainment
+T302,U003,336.07,USD,2025-10-22T13:33:45,Restaurant dinner,Entertainment
+T303,U003,150.88,USD,2025-08-17T13:33:45,Flight booking,Travel
+T304,U003,139.44,USD,2025-09-16T13:33:45,Flight booking,Utilities
+T305,U003,40.95,USD,2025-10-18T13:33:45,Grocery store purchase,Utilities
+T306,U003,261.49,USD,2025-09-13T13:33:45,Grocery store purchase,Travel
+T307,U003,496.31,USD,2025-09-04T13:33:45,Electric bill,Dining
+T308,U003,359.64,USD,2025-10-08T13:33:45,Restaurant dinner,Utilities
+T309,U003,370.15,USD,2025-10-29T13:33:45,Flight booking,Dining
+T310,U003,143.98,USD,2025-08-13T13:33:45,Movie tickets,Dining
+T311,U003,390.27,USD,2025-07-22T13:33:45,Movie tickets,Utilities
+T312,U003,219.33,USD,2025-10-20T13:33:45,Movie tickets,Entertainment
+T313,U003,153.7,USD,2025-08-26T13:33:45,Movie tickets,Utilities
+T314,U003,85.21,USD,2025-09-19T13:33:45,Grocery store purchase,Travel
+T315,U003,108.74,USD,2025-10-24T13:33:45,Electric bill,Utilities
+T316,U003,391.15,USD,2025-08-09T13:33:45,Movie tickets,Groceries
+T317,U003,237.09,USD,2025-08-07T13:33:45,Movie tickets,Travel
+T318,U003,423.44,USD,2025-09-28T13:33:45,Flight booking,Entertainment
+T319,U003,468.64,USD,2025-08-26T13:33:45,Grocery store purchase,Utilities
+T320,U003,487.71,USD,2025-10-16T13:33:45,Restaurant dinner,Travel
+T321,U003,85.85,USD,2025-08-02T13:33:45,Restaurant dinner,Groceries
+T322,U003,468.1,USD,2025-10-30T13:33:45,Movie tickets,Dining
+T323,U003,407.3,USD,2025-10-08T13:33:45,Grocery store purchase,Travel
+T324,U003,286.96,USD,2025-09-06T13:33:45,Restaurant dinner,Entertainment
+T325,U003,406.99,USD,2025-08-15T13:33:45,Restaurant dinner,Utilities
+T326,U003,264.56,USD,2025-10-19T13:33:45,Grocery store purchase,Groceries
+T327,U003,12.21,USD,2025-09-03T13:33:45,Flight booking,Entertainment
+T328,U003,434.05,USD,2025-08-25T13:33:45,Movie tickets,Groceries
+T329,U003,287.45,USD,2025-09-16T13:33:45,Grocery store purchase,Utilities
+T330,U003,247.38,USD,2025-09-19T13:33:45,Grocery store purchase,Travel
+T331,U003,117.86,USD,2025-08-31T13:33:45,Flight booking,Utilities
+T332,U003,137.46,USD,2025-10-17T13:33:45,Flight booking,Groceries
+T333,U003,240.37,USD,2025-09-30T13:33:45,Restaurant dinner,Travel
+T334,U003,59.28,USD,2025-09-26T13:33:45,Electric bill,Entertainment
+T335,U003,314.86,USD,2025-10-16T13:33:45,Electric bill,Entertainment
+T336,U003,379.72,USD,2025-08-27T13:33:45,Grocery store purchase,Entertainment
+T337,U003,387.34,USD,2025-08-12T13:33:45,Movie tickets,Travel
+T338,U003,115.97,USD,2025-07-23T13:33:45,Restaurant dinner,Utilities
+T339,U003,478.88,USD,2025-09-15T13:33:45,Flight booking,Dining
+T340,U003,160.3,USD,2025-10-26T13:33:45,Movie tickets,Groceries

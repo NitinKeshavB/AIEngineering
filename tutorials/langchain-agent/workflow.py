@@ -85,3 +85,4 @@ def tool_chain(user_input: str, config: RunnableConfig):
     return llm_chain.invoke({**input_, "messages": [ai_msg, *tool_msgs]}, config=config)
 
 print(tool_chain.invoke("How's the economy doing today?").model_dump())
+# %%

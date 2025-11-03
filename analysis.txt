@@ -1,0 +1,13 @@
+Investment Property Analysis
+
+Current Mortgage Rates:
+15-year: 4.875% (APR: 5.558%)
+30-year: 5.375% (APR: 5.789%)
+
+Available Balance: $100,000
+
+Cash-Flow Spreadsheet:
+Property Price,Down Payment (%),Loan Amount,Interest Rate,Term (yrs),Monthly P&I,Rent,Other Income,Operating Expenses,Net Cash Flow
+120000,20,96000,5.375%,30,543,1200,0,300,357
+150000,20,120000,5.375%,30,679,1500,0,350,471
+200000,20,160000,5.375%,30,907,2000,0,400,693

@@ -12,7 +12,7 @@ client = Groq(
 chat_completion = client.chat.completions.create(
     messages=[
         {"role": "system", "content": "You are a financial assistant"},
-        {"role": "user", "content": "Hello"},
+        {"role": "user", "content": "Hello and what you can do for me today?"},
     ],
     stream=False,
     temperature=0,

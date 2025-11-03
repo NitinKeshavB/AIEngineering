@@ -19,7 +19,7 @@ Open your OS shell terminal and run through these shell commands:
 #### Step 1 - Clone the repo
 ```shell
 # Run this in the terminal
-git clone https://github.com/Join-AI-School/AIE-Cohort-202509.git
+git clone https://github.com/NitinKeshavB/AIEngineering.git
 ```
 
 #### Step 2 - Install uv package manager

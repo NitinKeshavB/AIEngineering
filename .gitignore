@@ -58,3 +58,4 @@ gcp-service-account-key.json
 # Project files
 *reflect.py
 teaching/*
+src/*
